@@ -1,6 +1,6 @@
 {
 	"name": "@mailflare/plugin-app-email",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"private": true,
 	"type": "module",
 	"exports": {
@@ -92,7 +92,7 @@
 		"sdk": "^1.0.0",
 		"isolated": true,
 		"dataRemoval": "empty",
-		"repository": "coworkinc/plugin-app-email"
+		"repository": "justhober/coworkinc-app-email"
 	},
 	"dependencies": {
 		"@mailflare/plugin-sdk": "*"
